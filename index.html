@@ -82,13 +82,14 @@ Supersonic passenger flight offers the possibility of significatly reducing inte
 <hr>
 
 <h3 id="Introduction">1. Introduction</h3>
-
+<pre id="Introduction_InText">
 <p id="Introduction_InText" class="ex1" style="white-space:normal; overflow-wrap:break-word;">
 Supersonic flight refers to travelling at speeds greater than the speed of sound, offering the potential to significantly reduce international travel times. However, following the retirement of Concorde in 2003, commerical supersonic passenger services came to an end. This was largely due to challenges involving high operating costs, excessive fuel consumption, environmental concerns and the disturbance caused by sonic booms. In recent years, advances in aerospace engineering have renewed interest in developing a new generation of supersonic passenger aircraft. Projects such as NASA's X-59 demonstrate efforts to address some of the technical and noise-related challenges. This article investigates whether advances in aircraft design and propulsion can make commercial supersonic passenger flight environmentally and economically viable.
 </p>
+</pre>
 <hr>
 <h3 id="Engineering">2. Engineering Challenges</h3>
-
+<p id="Challenges_InText">
 <p>
 One of the main engineering challenges facing supersonic aircraft is aerodynamic drag. When an aircraft travels faster than the speed of sound, shock waves form around its structure, contributing to wave drag. This increases the aerodynamic resistance experienced by the aircraft, meaning its engines must generate greater thrust to maintain supersonic speeds. Consequently, higher drag can lead to increased fuel consumption, operating costs and carbon emissions. Sun and Smith (2017) identify wave drag, skin-friction drag and lift-induced drag as important components affecting supersonic aircraft performance.
 </p>
@@ -107,7 +108,7 @@ Furthermore, sonic boom remains a significant obstacle to commercial supersonic 
 
 <hr>
 <h3 id="Environment">3. Environmental Impact</h3>
-
+<p id="Impact_InText">
 <p>
 One of the biggest environmental concerns associated with supersonic aviation is its high fuel consumption. Due to increased aerodynamic drag and the thrust required to maintain supersonic speeds, these aircraft may consume more fuel per passenger-kilometre than conventional passenger aircraft. This can result in higher carbon dioxide (CO2) emissions, contributing to global warming. The European Union Aviation Safety Agency (EASA) identifies increased fuel consumption per passenger-kilometre as a major environmental challenge for future supersonic aircraft (EASA, n.d.).
 </p>
@@ -122,7 +123,7 @@ Noise pollution is another environmental concern. Supersonic aircraft can produc
 
 <hr>
 <h3 id="Economics">4. Economic Viability</h3>
-
+<p id="Economic_InText">
 <p>
 The high operating costs associated with supersonic aircraft represent a significant barrier to commercial success. Increased fuel consumption, specialised engines and advanced aircraft structures can make them more expensive to operate than conventional passenger aircraft. Klingenberg and Belke (2024) investigated the profitability of supersonic travel and estimated that operating costs per seat could be approximately 50% higher than those of comparable conventional aircraft in their model. This suggests that airlines may need to charge higher ticket prices to recover additional costs.
 </p>
@@ -137,7 +138,7 @@ Companies such as Boom Supersonic are attempting to reintroduce commercial super
 
 <hr>
 <h3 id="Conclusion">5. Conclusion</h3>
-
+<p id="Conclusion_InText">
 <p>
 In conclusion, advances in aircraft design and propulsion have created new opportunities for the development of commercial supersonic passenger aircraft. Improvements in aerodynamics, engine technology and sonic boom reduction could help overcome some of the engineering challenges that previously limited supersonic aviation. However, significant environmental concerns remain, particularly regarding fuel consumption, carbon emissions and high-altitude atmospheric effects. Furthermore, high operating costs and uncertainty surrounding passenger demand present considerable economic barriers. Although projects such as NASA's X-59 demonstrate progress towards quieter supersonic flight, the widespread return of commercial supersonic passenger services remains uncertain. Therefore, further technological development and environmental improvements are necessary before supersonic aviation can become commercially and environmentally viable.
 </p>
@@ -241,8 +242,7 @@ In conclusion, advances in aircraft design and propulsion have created new oppor
     window.onload = getLastUpdatedTime;
 </script>
 
-
- <!-- //////////////////////////////////////////////////////////////////////////////// -->
+<!-- //////////////////////////////////////////////////////////////////////////////// -->
   <!-- ////////////////////////////// Word count function ////////////////////////////// -->
   <!-- //////////////////////////////////////////////////////////////////////////////// -->
 <!-- Placeholder for total word count -->
@@ -264,9 +264,12 @@ In conclusion, advances in aircraft design and propulsion have created new oppor
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = displayWordCount("Introduction_InText");
-    const AnalysisCount = displayWordCount("Analysis_InText");
+    const ChallengesCount = displayWordCount("Challenges_InText");
+    const ImpactCount = displayWordCount("Impact_InText");
+    const EconomicCount = displayWordCount("Economic_InText");
+    const ConclusionCount = displayWordCount("Conclusion_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount;
+    const totalWordCount = IntroductionCount + ChallengesCount + ImpactCount + EconomicCount + ConclusionCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
