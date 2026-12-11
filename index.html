@@ -54,6 +54,8 @@
       margin-left: 250px;
     }
     </style>
+
+    <script src="https://www.gstatic.com/charts/loader.js"></script>
       </head>
     
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -136,7 +138,51 @@ The high operating costs of supersonic aircraft make it less profitable compared
 Despite these challenges, supersonic travel could attract passengers who are keen on reducing travel times, particularly business travellers and premium customers. However, expensive tickets will only attract a small group. This creates uncertainty over whether airlines could consistently fill enough seats to run profitably.
 Companies such as Boom Supersonic are trying to revive commercial supersonic travel through their proposed Overture aircraft. However, commercial success is still uncertain because aircraft development, certification, operating costs, and passenger demand must all be addressed before becoming a reality.
 </p>
+<h2>Flight Time Comparison: London to New York</h2>
 
+<div id="flightTimeChart"
+     style="width: 100%; height: 450px;">
+</div>
+<script>
+    google.charts.load('current', {
+        packages: ['corechart']
+    });
+
+    google.charts.setOnLoadCallback(drawFlightTimeChart);
+
+    function drawFlightTimeChart() {
+        var data = google.visualization.arrayToDataTable([
+            ['Aircraft', 'Flight Time (hours)'],
+            ['Concorde', 3.5],
+            ['Boeing 787-10', 8.17]
+        ]);
+
+        var options = {
+            title: 'London to New York Flight Time',
+            hAxis: {
+                title: 'Flight Time (hours)',
+                minValue: 0
+            },
+            legend: {
+                position: 'none'
+            },
+            colors: ['#2878B5'],
+            animation: {
+                startup: true,
+                duration: 1000,
+                easing: 'out'
+            }
+        };
+
+        var chart = new google.visualization.BarChart(
+            document.getElementById('flightTimeChart')
+        );
+
+        chart.draw(data, options);
+    }
+
+    window.addEventListener('resize', drawFlightTimeChart);
+</script>
 <hr>
 <h3 id="Conclusion">5. Conclusion</h3>
 <p id="Conclusion_InText">
